@@ -1,0 +1,23 @@
+.navbar{
+    padding: 2rem;
+    display: flex;
+    justify-content:space-around;
+    justify-items: center;
+}
+
+.enlace-nav{
+    color:#3E4243;
+    font-weight: bold;
+    text-decoration: none;
+    cursor:pointer;}
+
+    enlace-nav:hover{
+        color: aquamarine;
+    }
+
+
+.logo{
+    width: 5rem;
+    display: flex;
+    justify-items: center;
+}
