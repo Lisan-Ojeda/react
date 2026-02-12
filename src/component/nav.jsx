@@ -1,6 +1,6 @@
 import '../assets/css/navbar.css'
 import Carrito from './carrito.jsx'
-import Logosrc from '../assets/essenza.jpg'
+import Logosrc from '../assets/perfumes/essenza.jpg'
 
 const  Navbar = () =>{
  return <>

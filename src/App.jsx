@@ -1,7 +1,7 @@
 import './App.css'
-
+import 'bootstrap/dist/css/bootstrap.min.css';
 import Itemlistconteiner from './component/itemslistconteiner.jsx'
-import Navbar from '../src/component/nav.jsx'        
+import Navbar from './component/nav.jsx'        
 function App() {
  
 
@@ -14,3 +14,4 @@ function App() {
 }
 
 export default App
+
